@@ -1,0 +1,16 @@
+{
+    "name": "com.studio.module-ads",
+    "rootNamespace": "Studio.ModuleAds",
+    "references": [
+        "com.studio.core-infra"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
